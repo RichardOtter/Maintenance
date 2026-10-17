@@ -29,8 +29,8 @@ def main():
     gen_bu_path = ext_root / r"backup\RootsMagic"
     gedcom_fldr_path = ext_root / r"Genealogy\Generated Output\GEDCOM"
     file_listing_fldr_path = ext_root / r"Genealogy\Generated Output\File listings"
-    HASH_listing_fldr_path = ext_root / \
-        r"Genealogy\Generated Output\External files hash listings"
+    # HASH_listing_fldr_path = ext_root / \
+    #    r"Genealogy\Generated Output\External files hash listings"
     readme_path = media_fldr_path / r"Misc\for Research Snapshot--ReadMe.txt"
     web_site_fldr_path = ext_root / \
         r"Genealogy\Generated Output\WebSite - GedSite\Otter-Saito-o"
@@ -61,15 +61,15 @@ def main():
     latest_db_unlink_bk = get_latest_file(
         gen_bu_path, "Unlinked People*.rmbackup")
     latest_db_main_ged = get_latest_file(gedcom_fldr_path, "Otter-Saito*.ged")
-    latest_ex_files_HASH = get_latest_file(
-        HASH_listing_fldr_path, "MediaFiles_HASH*.txt")
+    # latest_ex_files_HASH = get_latest_file(
+    #     HASH_listing_fldr_path, "MediaFiles_HASH*.txt")
     latest_file_listings = get_latest_file(
         file_listing_fldr_path, "File_Listings*.txt")
 
     print(f"Latest backup found: {latest_db_main_bk}")
     print(f"Latest backup found: {latest_db_unlink_bk}")
     print(f"Latest GEDCOM found: {latest_db_main_ged}")
-    print(f'Latest hash file found: {latest_ex_files_HASH}')
+    # print(f'Latest hash file found: {latest_ex_files_HASH}')
     print(f"Latest File Listings found: {latest_file_listings}")
 
     copy_flash = prompt_yes_no("Copy to one or more Flash Drives")
@@ -110,8 +110,8 @@ def main():
         shutil.copy(latest_db_unlink_bk, misc_path)
         if latest_db_main_ged:
             shutil.copy(latest_db_main_ged, misc_path)
-        if latest_ex_files_HASH:
-            shutil.copy(latest_ex_files_HASH, misc_path)
+        # if latest_ex_files_HASH:
+        #     shutil.copy(latest_ex_files_HASH, misc_path)
         # Copy Work Logs, SW, Installer files
         shutil.copytree(gen_root / "GeneDB/Work Logs",
                         misc_path / "Work Logs", dirs_exist_ok=True)
