@@ -1,0 +1,228 @@
+Update various sw packages
+run in Powershell
+
+
+Powershell (needs elevated privilege)
+winget install Microsoft.PowerShell
+winget upgrade Microsoft.PowerShell
+
+winget install --id Microsoft.PowerShell --exact
+
+Git for Windows
+winget install --id Git.Git -e --source winget
+winget upgrade Git.Git
+
+VS Code
+winget install Microsoft.VisualStudioCode
+winget upgrade Microsoft.VisualStudioCode
+
+Python
+winget install --id Python.PythonInstallManager --source winget
+winget upgrade --id Python.PythonInstallManager --source winget
+py install 3
+py install --upgrade
+
+After uninstall or major/minor release, run-
+py -m pip install --upgrade pip
+py -m pip install --upgrade PyYAML
+py -m pip install --upgrade wakepy
+py -m pip install --upgrade Send2Trash
+
+
+(to get PythonInstallManager from Microsoft Store: winget install 9NQ7512CXL7T)
+
+py -m pip install --upgrade pip
+py -m pip install --upgrade PyYAML
+py -m pip install --upgrade wakepy
+
+
+winget install --id SQLite.SQLite
+
+
+All (never tried ths yet)
+winget upgrade --all
+
+
+2026-11-19-1041
+C:\Users\rotter>py -m pip list
+Package    Version
+---------- -------
+pip        26.3
+PyYAML     6.0.3
+Send2Trash 2.2.0
+wakepy     1.0.0
+
+
+2026-11-19-1042
+C:\Users\rotter>winget list
+Name                               Id                                  Version             Available            Source
+-----------------------------------------------------------------------------------------------------------------------
+7-Zip 26.06 (x64)                  7zip.7zip                           26.06                                    winget
+A Ruler for Windows                ARP\Machine\X64\{DCF4C336-18DB-449… 3.0
+App Installer                      Microsoft.AppInstaller              1.29.380.0                               winget
+AutoHotkey                         AutoHotkey.AutoHotkey               2.0.26              2.0.31               winget
+AV1 Video Extension                MSIX\Microsoft.AV1VideoExtension_2… 2.0.35.0
+AVC Encoder Video Extension        MSIX\Microsoft.AVCEncoderVideoExte… 1.1.57.0
+Backblaze                          ARP\Machine\X86\{63654DE4-6924-4A0… 9.2.2.897
+Beyond Compare 4.4.7               ScooterSoftware.BeyondCompare.4     4.4.7.28397                              winget
+Brother Print Support App          MSIX\C2258428.Brother.PrintSupport… 2.20.15.0
+Canon IJ Scan Utility              ARP\Machine\X86\Canon_IJ_Scan_Util… 1.6.1.2
+Canon Inkjet Printer/Scanner/Fax … ARP\Machine\X86\CANONIJPLM100       6.7.0
+CanoScan LiDE 400 Scanner Driver   ARP\Machine\X64\{1199FAD5-9546-44f… 1.00
+Claude                             Anthropic.Claude                    1.9659.2.0          4.29.0               winget
+Command Palette                    MSIX\Microsoft.CommandPalette_0.11… 0.11.11762.0
+Copilot                            ARP\Machine\X86\Microsoft Copilot   157.0.4341.60
+Copilot                            Microsoft.365Copilot                157.0.4341.60                            winget
+Deutsch Local Experience Pack      MSIX\Microsoft.LanguageExperienceP… 26100.171.280.0
+Dev Home                           MSIX\Microsoft.Windows.DevHome_0.0… 0.0.0.0
+Facebook                           ARP\User\X64\d598adb8b4b2bcd6e0fb8… 1.0
+Feedback Hub                       MSIX\Microsoft.WindowsFeedbackHub_… 2.2609.102.0
+FileZilla 3.69.5                   ARP\Machine\X86\FileZilla Client    3.69.5
+Game Bar                           MSIX\Microsoft.XboxGamingOverlay_7… 7.326.11042.0
+Game Speech Window                 MSIX\Microsoft.XboxSpeechToTextOve… 1.97.17002.0
+GedSite version 5.09               ARP\Machine\X64\{F60DD156-BDC0-475… 5.09
+Get Help                           MSIX\Microsoft.GetHelp_10.2409.426… 10.2409.42652.0
+Git                                Git.Git                             2.55.0.4            2.56.0.4             winget
+GitKraken                          Axosoft.GitKraken                   12.4.0              12.6.1               winget
+Gmail                              ARP\User\X64\4726330c75b42807d11a2… 1.0
+Google Calendar                    ARP\User\X64\2391f82f0579af2c0d344… 1.0
+Google Chrome                      ARP\Machine\X86\Google Chrome       157.0.8103.79
+Google Contacts                    ARP\User\X64\23d2c5e388db37141e7ba… 1.0
+Google Drive                       Google.GoogleDrive                  134.0.1.0                                winget
+Google Maps                        ARP\User\X64\dcd5f7d134b1d7345508a… 1.0
+HEIF Image Extension               MSIX\Microsoft.HEIFImageExtension_… 1.2.65.0
+HEVC Video Extensions from Device… MSIX\Microsoft.HEVCVideoExtension_… 2.5.48.0
+Intel(R) Arc Software & Drivers    ARP\Machine\X64\Intel(R) Arc Softw… 1.0.916.8
+Intel(R) Chipset Device Software   ARP\Machine\X86\{d86cfdf3-0928-4b8… 10.1.19899.8597
+Intel(R) Management Engine Compon… ARP\Machine\X64\{1CEAC85D-2590-476… 2425.6.26.0
+Intel(R) Serial IO                 ARP\Machine\X64\{9FD91C5C-44AE-4D9… 30.100.2417.30
+Intel(R) Wireless Bluetooth(R)     ARP\Machine\X86\{00000060-0230-103… 23.60.0.1
+Intel® Graphics Command Center     MSIX\AppUp.IntelGraphicsExperience… 1.100.5688.0
+Intel® Graphics Software           MSIX\AppUp.IntelArcSoftware_26.36.… 26.36.2702.0
+Link Shell Extension               HermannSchinagl.LinkShellExtension  3.9.3.5                                  winget
+Local AI Manager for Microsoft 365 MSIX\aimgr_0.20.63.0_x64__8wekyb3d… 0.20.63.0
+MatchFetch                         ARP\User\X64\MatchFetch_is1         2.1.2
+Microsoft .Net Native Framework P… MSIX\Microsoft.NET.Native.Framewor… 2.2.29512.0
+Microsoft .Net Native Framework P… MSIX\Microsoft.NET.Native.Framewor… 2.2.29512.0
+Microsoft .Net Native Runtime Pac… Microsoft.DotNet.Native.Runtime     2.2.28604.0                              winget
+Microsoft .Net Native Runtime Pac… Microsoft.DotNet.Native.Runtime     2.2.28604.0                              winget
+Microsoft .NET SDK 10.0.404 (x64)  Microsoft.DotNet.SDK.10             10.0.404                                 winget
+Microsoft 365 - de-de              ARP\Machine\X64\O365HomePremRetail… 16.0.20527.20196
+Microsoft 365 - en-us              ARP\Machine\X64\O365HomePremRetail… 16.0.20527.20196
+Microsoft Bing                     MSIX\Microsoft.BingSearch_1.2.162.… 1.2.162.0
+Microsoft Clipchamp                MSIX\Clipchamp.Clipchamp_4.7.10220… 4.7.10220.0
+Microsoft Defender                 MSIX\Microsoft.6365217CE6EB4_102.2… 102.2504.16004.0
+Microsoft Edge                     Microsoft.Edge                      157.0.4341.60                            winget
+Microsoft Edge                     MSIX\Microsoft.MicrosoftEdge.Stabl… 152.0.4191.62
+Microsoft Edge For Game Bar        MSIX\Microsoft.Edge.GameAssist_1.0… 1.0.4019.0
+Microsoft Engagement Framework     MSIX\Microsoft.Services.Store.Enga… 10.0.23012.0
+Microsoft Engagement Framework     MSIX\Microsoft.Services.Store.Enga… 10.0.23012.0
+Microsoft Katja (Natural) - Germa… MSIX\MicrosoftWindows.Voice.de-DE.… 1.0.4.0
+Microsoft OneDrive                 Microsoft.OneDrive                  26.212.1029.0006                         winget
+Microsoft Photos                   MSIX\Microsoft.Windows.Photos_2026… 2026.11090.22001.0
+Microsoft Sticky Notes             MSIX\Microsoft.MicrosoftStickyNote… 4.0.6104.0
+Microsoft Store                    MSIX\Microsoft.WindowsStore_22610.… 22610.1401.8.0
+Microsoft Teams                    Microsoft.Teams                     26198.304.4946.9672 26288.2004.5269.3420 winget
+Microsoft To Do                    MSIX\Microsoft.Todos_0.179.8901.0_… 0.179.8901.0
+Microsoft Visual C++ 2015 UWP Des… Microsoft.VCLibs.Desktop.14         14.0.33728.0                             winget
+Microsoft Visual C++ 2015 UWP Des… Microsoft.VCLibs.Desktop.14         14.0.33728.0                             winget
+Microsoft Visual C++ 2015 UWP Run… Microsoft.VCLibs.14                 14.0.33519.0                             winget
+Microsoft Visual C++ 2015 UWP Run… Microsoft.VCLibs.14                 14.0.33519.0                             winget
+Microsoft Visual C++ v14 Redistri… Microsoft.VCRedist.2015+.x64        14.52.37029.0                            winget
+Microsoft Visual C++ v14 Redistri… Microsoft.VCRedist.2015+.x86        14.52.37029.0                            winget
+Microsoft Visual Studio Code (Use… XP9KHM4BK9FZ7Q                      1.147.0                                  msstore
+Microsoft Visual Studio Installer  ARP\Machine\X64\{6F320B93-EE3C-482… 4.12.34.54489
+Microsoft Windows Application Com… ARP\Machine\X64\{22221111-1111-111… Unknown
+Microsoft Windows Desktop Runtime… Microsoft.DotNet.DesktopRuntime.8   8.0.34                                   winget
+Microsoft Windows Desktop Runtime… Microsoft.DotNet.DesktopRuntime.9   9.0.23                                   winget
+Microsoft.Office.ActionsServer     MSIX\Microsoft.Office.ActionsServe… 16.0.20527.20196
+Microsoft.UI.Xaml.2.8              Microsoft.UI.Xaml.2.8               8.2511.26001.0                           winget
+Microsoft.UI.Xaml.2.8              Microsoft.UI.Xaml.2.8               8.2501.31001.0                           winget
+Mobile devices                     MSIX\MicrosoftWindows.CrossDevice_… 1.26101.77.0
+MPEG-2 Video Extension             MSIX\Microsoft.MPEG2VideoExtension… 1.2.32.0
+MSN Weather                        MSIX\Microsoft.BingWeather_4.54.63… 4.54.63045.0
+News                               MSIX\Microsoft.BingNews_4.56.21872… 4.56.21872.0
+OfficePushNotificationsUtility     MSIX\Microsoft.OfficePushNotificat… 16.0.20527.20196
+OneDrive                           MSIX\Microsoft.OneDriveSync_26212.… 26212.1029.6.0
+OraHost version 1.74               ARP\Machine\X86\{C705D3CB-8F82-450… 1.74
+Outlook for Windows                Microsoft.Outlook                   1.2026.929.200                           winget
+Paint                              MSIX\Microsoft.Paint_11.2609.441.0… 11.2609.441.0
+Phone Link                         MSIX\Microsoft.YourPhone_1.26092.1… 1.26092.119.0
+Photos                             ARP\Machine\X64\ODPhotosOneDriveSe… 26.212.1029.0006
+Photos                             MSIX\Microsoft.OneDrive.Photos_26.… 26.212.1029.6
+Power Automate                     MSIX\Microsoft.PowerAutomateDeskto… 1.0.2164.0
+PowerShell                         Microsoft.PowerShell                7.7.0.0                                  winget
+PowerShell 7.6.10.0-x64            Microsoft.PowerShell                7.6.10.0                                 winget
+PowerToys (Preview) x64            XP89DCGQ3K6VLD                      0.100.2             0.102.3101.0         msstore
+PowerToys FileLocksmith Context M… MSIX\Microsoft.PowerToys.FileLocks… 0.100.2.0
+PowerToys PowerRename Context Menu MSIX\Microsoft.PowerToys.PowerRena… 0.100.2.0
+PowerToys.SparseApp                MSIX\Microsoft.PowerToys.SparseApp… 0.100.2.0
+Python 3.14.10                     Python.Python.3.14                  < 3.14.0                                 winget
+Python 3.15.2                      Python.Python.3.14                  > 3.14.10                                winget
+Python Install Manager             Python.PythonInstallManager         26.4.240.0                               winget
+Quick Assist                       MSIX\MicrosoftCorporationII.QuickA… 2.0.61.0
+Quicken                            Quicken.Quicken                     27.1.70.20                               winget
+Raw Image Extension                MSIX\Microsoft.RawImageExtension_2… 2.5.42.0
+Realtek Audio Control              MSIX\RealtekSemiconductorCorp.Real… 1.51.331.0
+RootsMagic 11.5.0.0                RootsMagic.RootsMagic.11            11.5.0.0                                 winget
+RootsMagic 12.1.3.0                ARP\Machine\X64\{675AFD4C-1617-42F… RootsMagic 12.1.3.0
+Snipping Tool                      MSIX\Microsoft.ScreenSketch_11.260… 11.2609.15.0
+Solitaire & Casual Games           MSIX\Microsoft.MicrosoftSolitaireC… 4.27.9181.0
+Speech Pack - German (Germany)     MSIX\MicrosoftWindows.Speech.de-DE… 1.0.13.0
+SQLite Expert Personal 5.5.44.660  CoralCreek.SQLiteExpert.Personal    5.5.44.660                               winget
+SQLite Expert Personal 6.2.12.746  CoralCreek.SQLiteExpert.Personal    6.2.12.746          6.2.16.750           winget
+Start Experiences App              MSIX\Microsoft.StartExperiencesApp… 1.398.2.0
+Store Experience Host              MSIX\Microsoft.StorePurchaseApp_22… 22609.1401.1.0
+Visual Studio Build Tools 2026     Microsoft.VisualStudio.BuildTools   18.12.1                                  winget
+Visual Studio Code                 MSIX\Microsoft.VisualStudioCode_1.… 1.0.147.0
+VP9 Video Extensions               MSIX\Microsoft.VP9VideoExtensions_… 1.2.20.0
+WD Discovery                       ARP\Machine\X86\WDDiscovery         5.2.730
+Web Media Extensions               MSIX\Microsoft.WebMediaExtensions_… 2.1.51.0
+WebP Image Extension               MSIX\Microsoft.WebpImageExtension_… 1.2.31.0
+WhatsApp                           MSIX\5319275A.WhatsAppDesktop_2.26… 2.2644.101.0
+Widgets Platform Runtime           MSIX\Microsoft.WidgetsPlatformRunt… 1.6.19.0
+WinAppRuntime.Main.1.8             MSIX\MicrosoftCorporationII.WinApp… 8000.994.2142.0
+WinAppRuntime.Main.2               MSIX\MicrosoftCorporationII.WinApp… 2.6.5.0
+WinAppRuntime.Singleton            MSIX\MicrosoftCorporationII.WinApp… 8002.6.5.0
+Windows Application Compatibility… MSIX\Microsoft.ApplicationCompatib… 1.2511.9.0
+Windows Calculator                 MSIX\Microsoft.WindowsCalculator_1… 11.2607.0.0
+Windows Camera                     MSIX\Microsoft.WindowsCamera_2026.… 2026.2608.1.0
+Windows Clock                      MSIX\Microsoft.WindowsAlarms_11.26… 11.2607.20.0
+Windows Media Player               MSIX\Microsoft.ZuneMusic_11.2609.1… 11.2609.11.0
+Windows Notepad                    MSIX\Microsoft.WindowsNotepad_11.2… 11.2607.14.0
+Windows Package Manager Source (w… MSIX\Microsoft.Winget.Source_2026.… 2026.1119.1759.1
+Windows Security                   MSIX\Microsoft.SecHealthUI_1000.29… 1000.29680.1000.0
+Windows Sound Recorder             MSIX\Microsoft.WindowsSoundRecorde… 1.1.127.0
+Windows Subsystem for Linux        Microsoft.WSL                       2.6.3.0             3.0.5                winget
+Windows Terminal                   Microsoft.WindowsTerminal           1.24.12741.0        1.25.3131.0          winget
+Windows Web Experience Pack        MSIX\MicrosoftWindows.Client.WebEx… 526.21100.40.0
+WindowsAppRuntime.1.7              Microsoft.WindowsAppRuntime.1.7     1.7.9                                    winget
+WindowsAppRuntime.1.7              Microsoft.WindowsAppRuntime.1.7     1.7.9                                    winget
+WindowsAppRuntime.1.7              Microsoft.WindowsAppRuntime.1.7     1.7.8                                    winget
+WindowsAppRuntime.1.7              Microsoft.WindowsAppRuntime.1.7     1.7.7                                    winget
+WindowsAppRuntime.1.7              Microsoft.WindowsAppRuntime.1.7     1.7.6                                    winget
+WindowsAppRuntime.1.7              Microsoft.WindowsAppRuntime.1.7     1.7.5                                    winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     > 1.8.10                                 winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     > 1.8.10                                 winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     > 1.8.10                                 winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     > 1.8.10                                 winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     1.8.10                                   winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     1.8.9                                    winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     1.8.8                                    winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     1.8.7                                    winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     1.8.6                                    winget
+WindowsAppRuntime.1.8              Microsoft.WindowsAppRuntime.1.8     1.8.5                                    winget
+WindowsAppRuntime.2                Microsoft.WindowsAppRuntime.2       2.7.0.0                                  winget
+WindowsAppRuntime.2                Microsoft.WindowsAppRuntime.2       2.7.0.0                                  winget
+WindowsAppRuntime.2                Microsoft.WindowsAppRuntime.2       2.6.5.0                                  winget
+WindowsAppRuntime.2                Microsoft.WindowsAppRuntime.2       2.6.4.0                                  winget
+WindowsAppRuntime.2                Microsoft.WindowsAppRuntime.2       2.5.1.0                                  winget
+WindowsAppRuntime.2                Microsoft.WindowsAppRuntime.2       2.4.0.0                                  winget
+WindowsAppRuntime.2                Microsoft.WindowsAppRuntime.2       2.3.1.0                                  winget
+X-Mouse Button Control 2.20.5      Highresolution.X-MouseButtonControl 2.20.5                                   winget
+XBOX                               MSIX\Microsoft.GamingApp_2612.1001… 2612.1001.25.0
+Xbox Identity Provider             MSIX\Microsoft.XboxIdentityProvide… 12.130.16001.0
+Xbox TCUI                          MSIX\Microsoft.Xbox.TCUI_1.24.1000… 1.24.10001.0
+Zoom Workplace                     Zoom.Zoom.EXE                       7.1.9 (48550)       7.2.5 (51704)        winget
+
+C:\Users\rotter>

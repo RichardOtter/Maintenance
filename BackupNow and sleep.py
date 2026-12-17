@@ -11,7 +11,7 @@ import msvcrt
 # ===================================================DIV60==
 # Path to Google Drive executable (Drive for desktop)
 GOOGLE_DRIVE_EXE = Path(
-    r"C:\Program Files\Google\Drive File Stream\132.0.0.0\GoogleDriveFS.exe"
+    r"C:\Program Files\Google\Drive File Stream\135.0.1.0\GoogleDriveFS.exe"
 )
 GOOGLE_DRIVE_DEST = Path(r"G:\My Drive\BackUp files\daily latest RM")
 ONEDRIVE_DEST = Path(os.environ['USERPROFILE']) / \
