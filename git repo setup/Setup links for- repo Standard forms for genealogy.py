@@ -58,7 +58,7 @@ def main():
 
 #   REM folders
 
-    TP_fldr = repo_fldr / "Transcription projects"
+    TP_fldr = repo_fldr / "Transcription projects (unrelated)"
     shutil.rmtree(repo_fldr / TP_fldr, ignore_errors=True)
     TP_fldr.mkdir()
     subprocess.run(["mklink", r"/J"
@@ -80,6 +80,10 @@ def main():
     subprocess.run(["mklink", r"/J"
                     , Germany_fldr / r"Military"
                     , RM_linked_files_root / r"Sources\Military\Germany\Bayern\_Standard forms"]
+                    , shell=True)
+    subprocess.run(["mklink", r"/J"
+                    , Germany_fldr / r"Catholic Church Book"
+                    , RM_linked_files_root / r"Sources\Church Books\Roman Catholic\_Standard forms"]
                     , shell=True)
 
 

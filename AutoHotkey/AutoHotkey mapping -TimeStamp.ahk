@@ -1,5 +1,14 @@
-﻿; Kill hardware CapsLock completely
-*CapsLock::Return
+﻿; ===========================================DIV50==
+; NOT App / Window specific
+
+^!r::Reload()  ; Ctrl+Alt+R to reload
+
+
+; Kill hardware CapsLock completely
+;*CapsLock::Return
+
+; Use capslock for mute
+CapsLock::Send "{Volume_Mute}"
 
 ; Long‑press Scroll Lock to toggle CapsLock
 ; but the time delay does not work
@@ -13,15 +22,16 @@ ScrollLock::
 ; Remap Pause-Break key to sleep
 Pause::DllCall("PowrProf.dll\SetSuspendState", "int", 1, "int", 0, "int", 0)
 
-^!v:: {   ; Ctrl+Alt+V
-    KeyWait("Ctrl")
-    KeyWait("Alt")
-    Sleep(80)
-    ;SetKeyDelay(40, 50)
-    SetKeyDelay(25, 30)
-    SendEvent("FSPID=" . A_Clipboard)
-    SendEvent("{Enter}")
-}
+
+;^!v:: {   ; Ctrl+Alt+V
+;    KeyWait("Ctrl")
+;    KeyWait("Alt")
+;    Sleep(80)
+;    ;SetKeyDelay(40, 50)
+;    SetKeyDelay(25, 30)
+;    SendEvent("FSPID=" . A_Clipboard)
+;    SendEvent("{Enter}")
+;}
 
 
 
@@ -29,7 +39,13 @@ Pause::DllCall("PowrProf.dll\SetSuspendState", "int", 1, "int", 0, "int", 0)
 ; RootsMagic Edit Person (all sub panels)
 #HotIf WinActive("Edit Person")
 ; Time stamp
-^!t:: SendEvent (FormatTime("", "dd MMM yyyy"))
+^!t:: {
+        ToolTip "Ctrl-Alt-T chord pressed!"
+        Click  ; Click current mouse position
+        SendText (FormatTime("", "dd MMM yyyy"))
+        SetTimer(() => ToolTip(), -700)  ; Auto-clear after 500ms
+}
+
 ; always use plain text paste
 ^v::+^v
 
@@ -56,9 +72,9 @@ Pause::DllCall("PowrProf.dll\SetSuspendState", "int", 1, "int", 0, "int", 0)
 ; Make the Alt+Y confirmation key more accessible
 F4::!y
 
-F6::SendText "römisch-katholisch"
-F7::SendText "evangelisch"
-F8::SendText "_DONE"
+; F6::SendText "römisch-katholisch"
+; F7::SendText "evangelisch"
+; F8::SendText "_DONE"
 F9::SendText "►◄␤┃✝︎"
 
 
